@@ -51,5 +51,3 @@ Key JavaScript concepts used:
 - Dynamic UI updates
 
 ---
-
-## 📂 Project Structure
