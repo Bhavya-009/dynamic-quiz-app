@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <div id="main">
+        <!-- Navbar -->
+        <nav class="nav-bar">
+            <ul>
+                <li><a>Home</a></li>
+                <li><a>Categories</a></li>
+                <li><a>Contact</a></li>
+                <li><a>About</a></li>
+            </ul>
+        </nav>
+
+        <!-- Title -->
+        <h1 id="title"><i>QuizSprint</i></h1>
+
+        <!-- Rules -->
+        <div id="rules">
+            <h3 style="font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">Rules: </h3>
+            <ul type="disc">
+                <li>The quiz contains 10 questions.</li>
+                <li>Each question has 4 answer options, with 10 seconds to select the correct answer.</li>
+                <li>The total quiz duration is 100 seconds. The quiz will automatically end when the time runs out.</li>
+                <li>Once you move to the next question, you cannot return to previous questions.</li>
+                <li>The quiz includes questions from multiple domains:
+                    <ul type="circle">
+                        <li>Coding</li>
+                        <li>Science</li>
+                        <li>Sports</li>
+                        <li>Geography</li>
+                        <li>Finance</li>
+                    </ul>
+                </li>
+                <li>Your final score and correct answers will be displayed at the end of the quiz</li>
+            </ul>
+        </div>
+
+        <!-- Timer -->
+        <div class="timer-box">
+            <span>Quiz Timer: &#9203;<span id="quizTimer"></span></span>
+            <span>Question Timer: <span id="questionTimer"></span></span>
+        </div>
+
+        <!-- Progress bar -->
+        <div id="progress-bar"> 
+            <div id="progress"></div>
+        </div>
+        <div id="progress-text"></div>
+
+        <!-- Questions and options -->
+        <div class="quiz-box">
+            <p id="question"> </p>
+            <p id="options"> </p>
+        </div>
+        
+        <!-- Start Quiz button -->
+        <button id="start-btn" onclick="startQuiz()">Start Quiz</button>
+
+        <!-- Quiz Finished and Score -->
+        <div id="result" style="display: none;">
+                <p id="score">Score</p>
+        </div>
+        
+        <p id="finish" style="display: none;"> </p>
+        
+        <!-- Answers review panel -->
+        <div id="answers-panel" style="display:none;"></div>
+
+        <!-- Answers and Result button -->
+        <div id="end" style="display: none;">
+            <div>
+                <button id="answers" onclick="handleButtonClick('answers')">Show Answers</button>
+            </div>
+            <div id="restart">
+                <button id="restart-btn" onclick="handleButtonClick('restart')">Restart</button>
+            </div>
+        </div>
+
+    </div>
+
+    </div>
+
+</body>
+</html>
